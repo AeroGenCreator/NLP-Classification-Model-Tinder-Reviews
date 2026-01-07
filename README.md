@@ -5,17 +5,18 @@
 
 **Tecnologias**
 
-![Static Badge](https://img.shields.io/badge/Scikit--Learn-gray?style=flat&logo=scikit-learn&logoColor=white&color=gray)
-![Static Badge](https://img.shields.io/badge/Pandas-gray?style=flat&logo=pandas&logoColor=white&color=gray)
-![Static Badge](https://img.shields.io/badge/Docker-gray?style=flat&logo=docker&logoColor=white&color=gray)
-![Static Badge](https://img.shields.io/badge/Hugging%20Face-gray?style=flat&logo=hugging%20face&logoColor=white&color=gray)
-![Static Badge](https://img.shields.io/badge/Streamlit-gray?style=flat&logo=streamlit&logoColor=white&color=gray)
-![Static Badge](https://img.shields.io/badge/Python-gray?style=flat&logo=python&logoColor=white&color=gray)
-![Static Badge](https://img.shields.io/badge/Jupyter%20Notebook-gray?style=flat&logo=jupyter&logoColor=white&color=gray)
-![Static Badge](https://img.shields.io/badge/PyTorch--gray?logo=pytorch)
-![Static Badge](https://img.shields.io/badge/NLTK-gray)
-![Static Badge](https://img.shields.io/badge/Matplotlib-gray)
-![Static Badge](https://img.shields.io/badge/Seaborn-gray)
+![Static Badge](https://img.shields.io/badge/Scikit--Learn-gray?style=flat&logo=scikit-learn&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Pandas-gray?style=flat&logo=pandas&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Docker-gray?style=flat&logo=docker&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Hugging%20Face-gray?style=flat&logo=hugging%20face&&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Streamlit-gray?style=flat&logo=streamlit&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Python-gray?style=flat&logo=python&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Jupyter%20Notebook-gray?style=flat&logo=jupyter&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/PyTorch-gray?logo=pytorch&logoColor=white&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Matplotlib-black)
+![Static Badge](https://img.shields.io/badge/Seaborn-black)
+
+![Image Alt](https://github.com/AeroGenCreator/NLP-Classification-Model-Tinder-Reviews/blob/main/Cover.png)
 
 Este proyecto es una aplicación de procesamiento de lenguaje natural (NLP) diseñada para clasificar y analizar el sentimiento de las reseñas de usuarios de Tinder. Compara dos enfoques distintos: un modelo estadístico clásico y un modelo de Deep Learning de vanguardia.
 
@@ -71,11 +72,16 @@ Si deseas correr el proyecto en tu máquina:
 
        git clone https://github.com/AeroGenCreator/NLP-Classification-Model-Tinder-Reviews
 
-2. Instala las dependencias:
+2. Descarga la carpeta:
+
+       modelo_final_tinder_bert
+[BERT-Entrenado Para este proyecto](https://huggingface.co/spaces/Andres-AeroGenCreator/NLP-SentimentClassifier/tree/main)
+
+3. Instala las dependencias:
 
        pip install -r requirements.txt
 
-3. Corre la app:
+4. Corre la app:
 
        streamlit run app.py
 
