@@ -1,0 +1,12 @@
+pandas
+matplotlib
+seaborn
+ipykernel
+nltk
+scikit-learn
+torch
+transformers
+datasets
+accelerate
+ipywidgets
+streamlit
