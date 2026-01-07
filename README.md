@@ -89,4 +89,4 @@ Si deseas correr el proyecto en tu máquina:
 
 Si tienes alguna duda o quieres conectar para colaborar, puedes encontrarme en:
 
-🤝 [Mi LinkedIn](www.linkedin.com/in/andres-lopez-mendoza)
+🤝 [Mi LinkedIn](https://linkedin.com/in/andres-lopez-mendoza)
